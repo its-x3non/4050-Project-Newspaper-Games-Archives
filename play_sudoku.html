@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Sudoku
+        </title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="../css/main.css">
+        <script src="../js/includeHTML.js" defer></script>
+        <script src="scripts/sudoku.js" defer></script>
+    </head>
+    <body>
+        <!-- navigation -->
+        <div data-include="../components/nav/nav.html" data-root="../"></div>
+
+        <h2>Sudoku</h2>
+        <p>Fill in the empty squares with numbers from 1 to 9.</p>
+        <div class="sudoku-controls">
+            <button id="new-puzzle" type="button">New puzzle</button>
+            <button id="check-puzzle" type="button">Check puzzle</button>
+        </div>
+        <p id="game-status" role="status" aria-live="polite">Loading puzzle...</p>
+        <div id="sudoku-grid" class="sudoku-grid" role="grid" aria-label="Sudoku puzzle"></div>
+    </body>
+</html>
